@@ -1,13 +1,14 @@
 # AGENTS.md
 
-Project conventions and architecture notes for AI coding assistants live in **[CLAUDE.md](CLAUDE.md)** — read it first.
+Read CLAUDE.md before changing the project.
 
-The repo has three parts: the front-end app in [`web/`](web), the 3D source files in [`blender/`](blender), and the tutorials in [`tutor/`](tutor). **All front-end code paths are relative to `web/`**, and npm commands run inside `web/`.
+The front-end application is in web/. All npm commands run from that directory:
 
-Quick start:
+    cd web
+    npm ci
+    npm run dev
+    npm run typecheck
+    npm run lint
+    npm run build
 
-```bash
-cd web
-npm install
-npm run dev   # http://localhost:5173
-```
+The site is a scroll-led React Three Fiber portfolio. Do not reintroduce the upstream author's personal assets; see NOTICE.
