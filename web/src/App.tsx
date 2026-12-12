@@ -6,7 +6,6 @@ import Scene from './scene/Scene'
 import NoiseOverlay from './ui/NoiseOverlay'
 import Resume from './ui/Resume'
 import Works from './ui/Works'
-import LoadingScreen from './ui/LoadingScreen'
 
 function Hero() {
   const ref = useRef<HTMLElement>(null)
@@ -76,7 +75,6 @@ export default function App() {
 
   return (
     <>
-      <LoadingScreen />
       <div className="scene-bg">
         <Canvas
           shadows={{ type: THREE.PCFShadowMap }}
